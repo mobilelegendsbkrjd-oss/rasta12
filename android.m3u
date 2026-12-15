@@ -823,6 +823,12 @@ https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 https://cdnbarinas.tvzamora.com/depelicula/index.m3u8
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx@SD",Azteca Deportes Network (576p)
 http://186.33.57.100:8000/play/a1x4/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.mx@SD",Sony Channel (720p)
+https://streaming.onnethn.com/SONY_HD/index.m3u8
+#EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (720p)
+https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
+#EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx@SD",Tlnovelas Latin America (720p)
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="📶TELEMUNDO xxx" tvg-logo="" group-title="W3U",📶TELEMUNDO xxx
 #EXTVLCOPT:http-referrer=https://www.futbollibre2.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.futbollibre2.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js
